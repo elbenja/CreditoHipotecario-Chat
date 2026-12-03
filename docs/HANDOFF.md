@@ -134,7 +134,7 @@ Both are disabled while a read is in flight.
 
 | | URL |
 | --- | --- |
-| Web (Vercel) | https://credito-hipotecario-chat.vercel.app |
+| Web (Vercel, custom domain) | https://dito.silverdesk.com |
 | API (Railway, project `Credito-Chat-API`) | https://credito-chat-api-production.up.railway.app |
 
 The integrated baseline is 433 tests passing (shared 53, API 166, web 214),
@@ -163,7 +163,7 @@ call, so this exercises the whole path for free:
 
 ```bash
 curl -s -i -X POST https://credito-chat-api-production.up.railway.app/api/chat \
-  -H "Origin: https://credito-hipotecario-chat.vercel.app" \
+  -H "Origin: https://dito.silverdesk.com" \
   -H "Content-Type: application/json" \
   -d '{"messages":[{"role":"user","content":"que opinas de bitcoin"}]}'
 ```

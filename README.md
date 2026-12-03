@@ -10,4 +10,4 @@ Camila, a fictional buyer, writes, “Estoy viendo un depa en Jesús María de S
 
 The panel gives estimates and buyer-provided figures distinct labels. The API checks the buyer’s messages before marking an extracted figure as buyer-provided. [See how the API checks the source](apps/api/src/pipeline/provenance.ts).
 
-[View the public design walkthrough](https://credito-hipotecario-chat.vercel.app/disenos/datos-fijados/)
+[View the public design walkthrough](https://dito.silverdesk.com/disenos/datos-fijados/)

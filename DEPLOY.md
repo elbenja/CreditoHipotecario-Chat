@@ -19,9 +19,12 @@ Environment variables:
 - `PORT` — injected by the host; the server also honours `API_PORT` locally.
 - `MOONSHOT_MODEL=kimi-k2.7-code-highspeed`
 - `MOONSHOT_BASE_URL=https://api.moonshot.ai/v1`
-- `CORS_ORIGIN` — set to the Vercel URL once it's known (comma-separated for
-  more than one origin). Left unset, CORS is wide open, matching this
-  deployment's deliberate choice to be public.
+- `CORS_ORIGIN` — set to the web app's public origin, e.g.
+  `https://dito.silverdesk.com` (comma-separated for more than one origin).
+  It must list every origin the app is served from: a custom domain added
+  in Vercel is a new origin and is blocked until it is listed here. Left
+  unset, CORS is wide open, matching this deployment's deliberate choice to
+  be public.
 - `DEMO_TURNS` (default 12), `DEMO_DAILY_TURNS` (default 150),
   `DEMO_SESSIONS_PER_IP` (default 3) — see "Public demo" below.
 
@@ -61,7 +64,7 @@ service, because Nixpacks does not reliably resolve the `>=22.6` range in
 
 1. Deploy the API first and get its public URL.
 2. Set `VITE_API_URL` on Vercel to that URL, then redeploy the web app.
-3. Set `CORS_ORIGIN` on the API to the Vercel URL.
+3. Set `CORS_ORIGIN` on the API to the web app's public origin.
 
 ## Security note
 
